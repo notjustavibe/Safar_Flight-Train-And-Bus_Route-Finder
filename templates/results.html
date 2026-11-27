@@ -1,0 +1,165 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon %}
+{% block title %}{% if routes %}{{ start }} to {{ end }}, {{ date_label }}{% else %}No route found{% endif %} – Safar{% endblock %}
+
+{% block head %}{% if routes %}<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">{% endif %}{% endblock %}
+
+{% block masthead %}
+<div class="wrap panel-wrap compact">
+  {% if routes %}
+  <button type="button" class="band-toggle" id="band-toggle" aria-expanded="false" aria-controls="search-form">
+    <span class="bt-summary"><strong>{{ form.source }} to {{ form.destination }}</strong><span>{{ date_label }}, after {{ form.time }}</span></span>
+    <span class="edit">Change search</span>
+  </button>
+  {% endif %}
+  {% set collapsible = routes %}
+  {% include "_form.html" %}
+</div>
+{% endblock %}
+
+{% block content %}
+<div class="wrap results-page">
+{% if error %}
+  <div class="alert" role="alert">
+    {{ icon('info') }}
+    <div>
+      <h1>No route found</h1>
+      <p>{{ error }}</p>
+      {% if retry_url %}<p class="alert-action"><a class="btn primary" href="{{ retry_url }}">Search from {{ retry_hub }} instead</a></p>
+      {% else %}<p class="alert-help">Try allowing more ways to travel, or pick a nearby city.</p>{% endif %}
+    </div>
+  </div>
+
+{% elif routes %}
+  {% for n in notices %}
+  <p class="notice" role="note">{{ icon('info') }}
+    <span><strong>{{ n.city }}</strong> has no flights, trains or coaches, so this search {{ 'starts from' if n.role == 'origin' else 'ends at' }}
+    <strong>{{ n.hub }}</strong>, about {{ n.km }} km away. Travel between them is not included.</span>
+  </p>
+  {% endfor %}
+
+  <div class="result-head">
+    <div>
+      <h1>{{ start }} to {{ end }}</h1>
+      <p class="result-sub">{{ date_label }}, leaving after {{ form.time }}. {{ class_label }} fares. Sorted by {{ criterion_label|lower }}.</p>
+    </div>
+    <div class="segmented view-switch" role="tablist" aria-label="Result view">
+      <button type="button" role="tab" data-view="routes" aria-selected="true">Routes</button>
+      <button type="button" role="tab" data-view="map" aria-selected="false">Map</button>
+    </div>
+  </div>
+
+  <div class="results" id="results" data-view="routes">
+    <div class="options-col">
+      <ol class="trips">
+        {% for route in routes %}
+        {% set it = route.itinerary %}
+        <li class="trip {{ 'is-selected' if loop.first }}" data-index="{{ loop.index0 }}">
+          <button type="button" class="trip-head" aria-expanded="{{ 'true' if loop.first else 'false' }}" aria-controls="trip-{{ loop.index0 }}">
+            {% if it %}
+            <span class="trip-times num">
+              <span class="t-clock">{{ it.depart|clock }}</span>
+              <span class="t-line" aria-hidden="true">
+                {% for leg in route.legs %}<span class="t-seg mode-{{ leg.mode }}" style="flex-grow: {{ leg.duration }}"></span>{% endfor %}
+              </span>
+              <span class="t-clock">{{ it.arrive|clock }}{% if it.arrive_day %}<sup title="Arrives {{ it.arrive_date }}">+{{ it.arrive_day }}</sup>{% endif %}</span>
+            </span>
+            {% endif %}
+            <span class="trip-price num">{{ route.total_cost|pkr }}</span>
+            <span class="trip-meta">
+              <span class="trip-modes">{% for m in route.modes %}<span class="mode-chip mode-{{ m }}">{{ icon(m) }}{{ mode_labels[m] }}</span>{% endfor %}</span>
+              <span>{{ (it.journey if it else route.total_time)|hm }}</span>
+              <span>{% if route.transfers %}{{ route.transfers }} change{{ 's' if route.transfers > 1 }}{% else %}Direct{% endif %}</span>
+              {% if route.cities|length > 2 %}<span class="via">via {{ route.cities[1:-1]|join(', ') }}</span>{% endif %}
+            </span>
+            {% if routes|length > 1 or (it and it.starts_later) %}
+            <span class="trip-tags">
+              {% if it and it.starts_later %}<span class="tag warn">Departs {{ it.depart_date }}</span>{% endif %}
+              {% if routes|length > 1 %}
+                {% if loop.first %}<span class="tag best">Best match</span>{% endif %}
+                {% if route.total_cost == cheapest %}<span class="tag">Lowest fare</span>{% endif %}
+                {% if it and it.journey == fastest %}<span class="tag">Quickest door to door</span>{% endif %}
+              {% endif %}
+            </span>
+            {% endif %}
+          </button>
+
+          <div class="trip-body" id="trip-{{ loop.index0 }}">
+            <ol class="timeline">
+              {% for leg in route.legs %}
+                {% if leg.wait is defined and not loop.first %}
+                <li class="tl-change">
+                  {{ icon('change') }}
+                  <span>Change at <strong>{{ leg.from }}</strong>: {{ leg.wait|hm }} between arrival and departure
+                  {%- if leg.layover_before %}, switching to {{ leg.mode_label|lower }}{% endif %}.</span>
+                </li>
+                {% endif %}
+                <li class="tl-stop">
+                  <span class="tl-time num">{% if leg.depart is defined %}{{ leg.depart|clock }}{% endif %}</span>
+                  <span class="tl-node mode-{{ leg.mode }}" aria-hidden="true"></span>
+                  <span class="tl-place"><strong>{{ leg.from }}</strong>{% if leg.from_code and leg.mode == 'flight' %} <abbr class="code">{{ leg.from_code }}</abbr>{% endif %}
+                    {% if leg.depart is defined and (leg.depart|dayplus) %}<span class="tl-date">{{ leg.depart_date }}</span>{% endif %}</span>
+                </li>
+                <li class="tl-ride mode-{{ leg.mode }}">
+                  <span class="tl-time num muted">{{ leg.duration|hm }}</span>
+                  <span class="tl-rail" aria-hidden="true"></span>
+                  <div class="tl-detail">
+                    <p class="ride-title">{{ icon(leg.mode) }}<strong>{{ leg.mode_label }}{% if leg.number %} {{ leg.number }}{% endif %}</strong>
+                      <span>{{ leg.carrier }}, {{ leg.service }}, {{ leg.distance }} km</span></p>
+                    <ul class="fare-chips" aria-label="Fares by class">
+                      {% for f in leg.fares %}
+                      <li class="{{ 'is-chosen' if f.name == leg.class_name }}" title="{{ f.perks|join(', ') }}">
+                        <span>{{ f.name }}</span><strong class="num">{{ f.price|pkr }}</strong></li>
+                      {% endfor %}
+                    </ul>
+                    {% if leg.others and leg.others|length > 1 %}
+                    <p class="others"><span>Departures that day</span>
+                      {% for o in leg.others %}<span class="dep-chip num {{ 'is-chosen' if o.chosen }}" title="{{ o.number }}">{{ o.clock }}</span>{% endfor %}
+                    </p>
+                    {% endif %}
+                  </div>
+                </li>
+                <li class="tl-stop">
+                  <span class="tl-time num">{% if leg.arrive is defined %}{{ leg.arrive|clock }}{% endif %}</span>
+                  <span class="tl-node mode-{{ leg.mode }}" aria-hidden="true"></span>
+                  <span class="tl-place"><strong>{{ leg.to }}</strong>{% if leg.to_code and leg.mode == 'flight' %} <abbr class="code">{{ leg.to_code }}</abbr>{% endif %}
+                    {% if leg.arrive is defined and (leg.arrive|dayplus) != (leg.depart|dayplus) %}<span class="tl-date">{{ leg.arrive_date }}</span>{% endif %}</span>
+                </li>
+              {% endfor %}
+            </ol>
+            <dl class="trip-summary num">
+              <div><dt>Total fare</dt><dd>{{ route.total_cost|pkr }}</dd></div>
+              {% if it %}
+              <div><dt>Door to door</dt><dd>{{ it.journey|hm }}</dd></div>
+              <div><dt>On board</dt><dd>{{ route.travel_time|hm }}</dd></div>
+              <div><dt>Waiting</dt><dd>{{ it.waiting|hm }}</dd></div>
+              {% endif %}
+              <div><dt>Distance</dt><dd>{{ '{:,}'.format(route.total_distance) }} km</dd></div>
+            </dl>
+          </div>
+        </li>
+        {% endfor %}
+      </ol>
+      <p class="method">{{ algorithm }}. Fares shown per adult, one way.</p>
+    </div>
+
+    <div class="map-col">
+      <div id="map" class="map-frame" role="img" aria-label="Map of the selected route"></div>
+      <p class="map-key">
+        <span class="key mode-flight">Flight</span><span class="key mode-train">Train</span><span class="key mode-bus">Coach</span>
+        {% if notices %}<span class="key nearby">To nearest big city</span>{% endif %}
+      </p>
+    </div>
+  </div>
+{% endif %}
+</div>
+{% endblock %}
+
+{% block scripts %}
+  {% if routes %}
+  <script id="routes-data" type="application/json">{{ routes|tojson }}</script>
+  <script id="notices-data" type="application/json">{{ notices|tojson }}</script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="{{ url_for('static', filename='results.js') }}"></script>
+  {% endif %}
+{% endblock %}

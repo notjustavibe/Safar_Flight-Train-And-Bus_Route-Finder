@@ -1,0 +1,84 @@
+{% from "_macros.html" import icon %}
+<form class="search-panel{{ ' collapsible' if collapsible }}" action="{{ url_for('search') }}" method="get" id="search-form">
+  <div class="row row-where">
+    <div class="field f-from">
+      <label for="source">From</label>
+      <select id="source" name="source" required>
+        <option value="" disabled {{ 'selected' if not form.source }}>Choose a city</option>
+        {% for c in cities %}<option value="{{ c.name }}" {{ 'selected' if c.name == form.source }}>{{ c.label }}</option>{% endfor %}
+      </select>
+    </div>
+    <button type="button" class="swap" id="swap" aria-label="Swap From and To" title="Swap From and To">{{ icon('swap') }}</button>
+    <div class="field f-to">
+      <label for="destination">To</label>
+      <select id="destination" name="destination" required>
+        <option value="" disabled {{ 'selected' if not form.destination }}>Choose a city</option>
+        {% for c in cities %}<option value="{{ c.name }}" {{ 'selected' if c.name == form.destination }}>{{ c.label }}</option>{% endfor %}
+      </select>
+    </div>
+    <div class="field f-date">
+      <label for="date">Travel date</label>
+      <input id="date" type="date" name="date" value="{{ form.date }}" min="{{ today }}" max="{{ max_date }}" required>
+    </div>
+    <div class="field f-time">
+      <label for="time">Leave after</label>
+      <input id="time" type="time" name="time" value="{{ form.time }}" step="300" required>
+    </div>
+  </div>
+
+  <div class="row row-how">
+    <fieldset class="field f-mode">
+      <legend>Travel by</legend>
+      <div class="segmented" id="modes">
+        {% for m in all_modes %}
+        <label class="seg mode-{{ m }}"><input type="checkbox" name="modes" value="{{ m }}" {{ 'checked' if m in form.modes }}>
+          <span>{{ icon(m) }}{{ mode_labels[m] }}</span></label>
+        {% endfor %}
+      </div>
+    </fieldset>
+
+    <fieldset class="field f-class">
+      <legend>Class</legend>
+      <div class="segmented">
+        {% for value, label in tiers.items() %}
+        <label class="seg" title="Flight: {{ tier_names.flight[value] }}. Train: {{ tier_names.train[value] }}. Coach: {{ tier_names.bus[value] }}.">
+          <input type="radio" name="fare_class" value="{{ value }}" {{ 'checked' if form.fare_class == value }}><span>{{ label }}</span></label>
+        {% endfor %}
+      </div>
+    </fieldset>
+
+    <div class="field f-criterion">
+      <label for="criterion">Sort by</label>
+      <select id="criterion" name="criterion">
+        {% for value, label in criteria.items() %}<option value="{{ value }}" {{ 'selected' if form.criterion == value }}>{{ label }}</option>{% endfor %}
+      </select>
+    </div>
+
+    <div class="field f-k">
+      <label for="k">Show</label>
+      <select id="k" name="k">
+        {% for n in range(1, 6) %}<option value="{{ n }}" {{ 'selected' if form.k|int == n }}>{{ n }} route{{ 's' if n > 1 }}</option>{% endfor %}
+      </select>
+    </div>
+
+    <div class="f-submit"><button class="btn primary" type="submit" id="submit">Search</button></div>
+  </div>
+
+  <div class="row row-extra">
+    <input type="hidden" name="nearby" value="0">
+    <label class="check"><input type="checkbox" name="nearby" value="1" {{ 'checked' if form.nearby }}>
+      If a town has no routes, start or end at the nearest big city</label>
+    <p class="class-hint" id="class-hint" aria-live="polite"></p>
+  </div>
+
+  <div class="weights" id="weights" hidden>
+    <div class="field"><label for="alpha">Weight per rupee</label>
+      <input id="alpha" type="number" name="alpha" min="0" step="any" value="{{ form.alpha }}"></div>
+    <div class="field"><label for="beta">Weight per minute</label>
+      <input id="beta" type="number" name="beta" min="0" step="any" value="{{ form.beta }}"></div>
+    <div class="field"><label for="gamma">Weight per leg</label>
+      <input id="gamma" type="number" name="gamma" min="0" step="any" value="{{ form.gamma }}"></div>
+    <p class="hint">Score = fare × weight + minutes × weight + legs × weight. The lowest score ranks first.</p>
+  </div>
+  <script type="application/json" id="tier-names">{{ tier_names|tojson }}</script>
+</form>

@@ -1,0 +1,164 @@
+route_id,source,destination,mode,carrier,service,cost_pkr,duration_min,distance_km,bidirectional
+R001,Karachi,Lahore,flight,PIA,Direct Flight,26600,117,1034,true
+R002,Karachi,Lahore,flight,AirBlue,Budget Flight,23400,132,1034,true
+R003,Karachi,Islamabad,flight,AirBlue,Direct Flight,28700,125,1143,true
+R004,Karachi,Islamabad,flight,Serene Air,Budget Flight,25300,140,1143,true
+R005,Karachi,Peshawar,flight,Serene Air,Direct Flight,28100,122,1109,true
+R006,Karachi,Multan,flight,AirSial,Direct Flight,21000,95,739,true
+R007,Karachi,Quetta,flight,PIA,Direct Flight,18300,84,593,true
+R008,Karachi,Faisalabad,flight,AirBlue,Direct Flight,24900,110,941,true
+R009,Karachi,Sialkot City,flight,Serene Air,Direct Flight,28300,123,1122,true
+R010,Karachi,Sukkur,flight,AirSial,Direct Flight,14000,67,366,true
+R011,Karachi,Gwadar,flight,PIA,Direct Flight,16000,75,473,true
+R012,Karachi,Turbat,flight,AirBlue,Direct Flight,14900,71,417,true
+R013,Karachi,Rahim Yar Khan,flight,Serene Air,Direct Flight,16700,78,513,true
+R014,Lahore,Islamabad,flight,AirSial,Direct Flight,12100,60,268,true
+R015,Lahore,Peshawar,flight,PIA,Direct Flight,14200,68,377,true
+R016,Lahore,Quetta,flight,AirBlue,Direct Flight,20600,93,715,true
+R017,Lahore,Multan,flight,Serene Air,Direct Flight,12900,63,313,true
+R018,Lahore,Sukkur,flight,AirSial,Direct Flight,19900,90,681,true
+R019,Islamabad,Quetta,flight,PIA,Direct Flight,20100,91,688,true
+R020,Islamabad,Multan,flight,AirBlue,Direct Flight,14900,71,416,true
+R021,Islamabad,Sialkot City,flight,Serene Air,Direct Flight,10700,54,193,true
+R022,Islamabad,Gwadar,flight,AirSial,Direct Flight,33700,144,1408,true
+R023,Islamabad,Skardu,flight,PIA,Direct Flight,16600,77,297,true
+R024,Islamabad,Gilgit,flight,AirBlue,Direct Flight,16200,75,273,true
+R025,Islamabad,Chitral,flight,Serene Air,Direct Flight,16000,75,265,true
+R026,Islamabad,Rahim Yar Khan,flight,AirSial,Direct Flight,19200,88,642,true
+R027,Peshawar,Chitral,flight,PIA,Direct Flight,14900,70,205,true
+R028,Quetta,Gwadar,flight,AirBlue,Direct Flight,20900,94,729,true
+R029,Quetta,Turbat,flight,Serene Air,Direct Flight,18500,85,607,true
+R030,Gwadar,Turbat,flight,AirSial,Direct Flight,9300,49,122,true
+R031,Lahore,Rahim Yar Khan,flight,PIA,Direct Flight,16900,79,523,true
+R032,Karachi,Lahore,train,Pakistan Railways,Intercity Express,3950,1150,1189,true
+R033,Karachi,Rawalpindi,train,Pakistan Railways,Intercity Express,4300,1263,1306,true
+R034,Karachi,Multan,train,Pakistan Railways,Intercity Express,2950,822,849,true
+R035,Karachi,Sukkur,train,Pakistan Railways,Intercity Express,1650,407,421,true
+R036,Karachi,Quetta,train,Pakistan Railways,Intercity Express,2450,660,682,true
+R037,Lahore,Rawalpindi,train,Pakistan Railways,Intercity Express,1300,287,296,true
+R038,Lahore,Multan,train,Pakistan Railways,Intercity Express,1500,348,360,true
+R039,Lahore,Peshawar,train,Pakistan Railways,Intercity Express,1700,420,434,true
+R040,Lahore,Faisalabad,train,Pakistan Railways,Intercity Express,800,134,139,true
+R041,Quetta,Sukkur,train,Pakistan Railways,Intercity Express,1550,367,379,true
+R042,Sukkur,Multan,train,Pakistan Railways,Intercity Express,1700,419,433,true
+R043,Multan,Rawalpindi,train,Pakistan Railways,Intercity Express,1800,453,468,true
+R044,Karachi,Hyderabad City,train,Pakistan Railways,Local Passenger,600,257,186,true
+R045,Hyderabad City,Nawabshah,train,Pakistan Railways,Local Passenger,450,171,121,true
+R046,Nawabshah,Sukkur,train,Pakistan Railways,Local Passenger,650,290,210,true
+R047,Sukkur,Larkana,train,Pakistan Railways,Local Passenger,400,117,80,true
+R048,Sukkur,Rahim Yar Khan,train,Pakistan Railways,Local Passenger,650,280,202,true
+R049,Rahim Yar Khan,Bahawalpur,train,Pakistan Railways,Local Passenger,700,299,217,true
+R050,Bahawalpur,Multan,train,Pakistan Railways,Local Passenger,450,163,114,true
+R051,Multan,Khanewal,train,Pakistan Railways,Local Passenger,350,86,57,true
+R052,Khanewal,Sahiwal,train,Pakistan Railways,Local Passenger,550,210,150,true
+R053,Sahiwal,Okara,train,Pakistan Railways,Local Passenger,300,71,46,true
+R054,Okara,Lahore,train,Pakistan Railways,Local Passenger,500,206,147,true
+R055,Lahore,Gujranwala,train,Pakistan Railways,Local Passenger,400,124,86,true
+R056,Gujranwala,Wazirabad,train,Pakistan Railways,Local Passenger,300,65,41,true
+R057,Wazirabad,Gujrat,train,Pakistan Railways,Local Passenger,250,35,19,true
+R058,Wazirabad,Sialkot City,train,Pakistan Railways,Local Passenger,300,75,49,true
+R059,Gujrat,Jhelum,train,Pakistan Railways,Local Passenger,350,96,64,true
+R060,Jhelum,Rawalpindi,train,Pakistan Railways,Local Passenger,450,171,120,true
+R061,Rawalpindi,Islamabad,train,Pakistan Railways,Local Passenger,250,29,14,true
+R062,Rawalpindi,Peshawar,train,Pakistan Railways,Local Passenger,600,253,183,true
+R063,Faisalabad,Sargodha,train,Pakistan Railways,Local Passenger,450,149,104,true
+R064,Faisalabad,Khanewal,train,Pakistan Railways,Local Passenger,650,286,207,true
+R065,Faisalabad,Gujranwala,train,Pakistan Railways,Local Passenger,550,231,165,true
+R066,Karachi,Hyderabad City,bus,Daewoo Express,Non-stop Coach,1000,195,193,true
+R067,Karachi,Hyderabad City,bus,Niazi Express,Intercity Coach,850,213,193,true
+R068,Karachi,Hyderabad City,bus,Road Master,Stopping Coach,750,243,193,true
+R069,Karachi,Lahore,bus,Faisal Movers,Non-stop Coach,5500,1242,1344,true
+R070,Karachi,Lahore,bus,Bilal Travels,Intercity Coach,4550,1364,1344,true
+R071,Karachi,Lahore,bus,Road Master,Stopping Coach,3750,1571,1344,true
+R072,Karachi,Islamabad,bus,Skyways,Non-stop Coach,6050,1371,1486,true
+R073,Karachi,Islamabad,bus,Niazi Express,Intercity Coach,5000,1506,1486,true
+R074,Karachi,Islamabad,bus,Road Master,Stopping Coach,4100,1734,1486,true
+R075,Lahore,Islamabad,bus,Daewoo Express,Non-stop Coach,1600,337,349,true
+R076,Lahore,Islamabad,bus,Bilal Travels,Intercity Coach,1350,369,349,true
+R077,Lahore,Islamabad,bus,Road Master,Stopping Coach,1150,423,349,true
+R078,Lahore,Faisalabad,bus,Faisal Movers,Non-stop Coach,850,163,157,true
+R079,Lahore,Faisalabad,bus,Niazi Express,Intercity Coach,750,177,157,true
+R080,Lahore,Faisalabad,bus,Road Master,Stopping Coach,650,201,157,true
+R081,Lahore,Sialkot City,bus,Skyways,Non-stop Coach,800,147,139,true
+R082,Lahore,Sialkot City,bus,Bilal Travels,Intercity Coach,700,159,139,true
+R083,Lahore,Sialkot City,bus,Road Master,Stopping Coach,600,181,139,true
+R084,Islamabad,Peshawar,bus,Daewoo Express,Non-stop Coach,950,186,182,true
+R085,Islamabad,Peshawar,bus,Niazi Express,Intercity Coach,850,202,182,true
+R086,Islamabad,Peshawar,bus,Road Master,Stopping Coach,700,230,182,true
+R087,Lahore,Multan,bus,Faisal Movers,Non-stop Coach,1850,389,406,true
+R088,Lahore,Multan,bus,Bilal Travels,Intercity Coach,1550,426,406,true
+R089,Lahore,Multan,bus,Road Master,Stopping Coach,1300,489,406,true
+R090,Karachi,Multan,bus,Skyways,Non-stop Coach,4000,893,960,true
+R091,Karachi,Multan,bus,Niazi Express,Intercity Coach,3300,980,960,true
+R092,Karachi,Faisalabad,bus,Daewoo Express,Non-stop Coach,5000,1132,1223,true
+R093,Karachi,Faisalabad,bus,Bilal Travels,Intercity Coach,4150,1243,1223,true
+R094,Karachi,Peshawar,bus,Faisal Movers,Non-stop Coach,5850,1331,1442,true
+R095,Karachi,Peshawar,bus,Niazi Express,Intercity Coach,4850,1462,1442,true
+R096,Karachi,Sukkur,bus,Skyways,Non-stop Coach,2100,453,476,true
+R097,Karachi,Sukkur,bus,Bilal Travels,Intercity Coach,1750,496,476,true
+R098,Karachi,Quetta,bus,Daewoo Express,Non-stop Coach,3250,721,771,true
+R099,Karachi,Quetta,bus,Niazi Express,Intercity Coach,2700,791,771,true
+R100,Karachi,Rawalpindi,bus,Faisal Movers,Non-stop Coach,6000,1362,1476,true
+R101,Karachi,Rawalpindi,bus,Bilal Travels,Intercity Coach,4950,1496,1476,true
+R102,Lahore,Rawalpindi,bus,Skyways,Non-stop Coach,1550,324,335,true
+R103,Lahore,Rawalpindi,bus,Niazi Express,Intercity Coach,1300,355,335,true
+R104,Lahore,Peshawar,bus,Daewoo Express,Non-stop Coach,2150,466,491,true
+R105,Lahore,Peshawar,bus,Bilal Travels,Intercity Coach,1800,511,491,true
+R106,Lahore,Gujranwala,bus,Faisal Movers,Non-stop Coach,600,101,89,true
+R107,Lahore,Gujranwala,bus,Niazi Express,Intercity Coach,550,109,89,true
+R108,Islamabad,Faisalabad,bus,Skyways,Non-stop Coach,1550,320,330,true
+R109,Islamabad,Faisalabad,bus,Bilal Travels,Intercity Coach,1300,350,330,true
+R110,Islamabad,Multan,bus,Daewoo Express,Non-stop Coach,2350,512,541,true
+R111,Islamabad,Multan,bus,Niazi Express,Intercity Coach,2000,561,541,true
+R112,Islamabad,Sialkot City,bus,Faisal Movers,Non-stop Coach,1250,248,251,true
+R113,Islamabad,Sialkot City,bus,Bilal Travels,Intercity Coach,1050,271,251,true
+R114,Multan,Faisalabad,bus,Skyways,Non-stop Coach,1300,262,266,true
+R115,Multan,Faisalabad,bus,Niazi Express,Intercity Coach,1100,286,266,true
+R116,Multan,Quetta,bus,Daewoo Express,Non-stop Coach,2400,526,556,true
+R117,Multan,Quetta,bus,Bilal Travels,Intercity Coach,2050,576,556,true
+R118,Sukkur,Quetta,bus,Faisal Movers,Non-stop Coach,1900,410,429,true
+R119,Sukkur,Quetta,bus,Niazi Express,Intercity Coach,1600,449,429,true
+R120,Hyderabad City,Sukkur,bus,Skyways,Non-stop Coach,1600,331,342,true
+R121,Hyderabad City,Sukkur,bus,Bilal Travels,Intercity Coach,1350,362,342,true
+R122,Bahawalpur,Lahore,bus,Daewoo Express,Non-stop Coach,2000,433,455,true
+R123,Bahawalpur,Lahore,bus,Niazi Express,Intercity Coach,1700,475,455,true
+R124,Rahim Yar Khan,Karachi,bus,Faisal Movers,Non-stop Coach,2850,626,667,true
+R125,Rahim Yar Khan,Karachi,bus,Bilal Travels,Intercity Coach,2400,687,667,true
+R126,Rawalpindi,Peshawar,bus,Skyways,Non-stop Coach,1000,193,190,true
+R127,Rawalpindi,Peshawar,bus,Niazi Express,Intercity Coach,850,210,190,true
+R128,Islamabad,Gilgit,bus,Daewoo Express,Non-stop Coach,2000,593,409,true
+R129,Islamabad,Gilgit,bus,Bilal Travels,Intercity Coach,1700,650,409,true
+R130,Karachi,Gwadar,bus,Faisal Movers,Non-stop Coach,3300,1012,710,true
+R131,Karachi,Gwadar,bus,Niazi Express,Intercity Coach,2750,1112,710,true
+R132,Hyderabad City,Nawabshah,bus,Bilal Travels,Intercity Coach,650,146,126,true
+R133,Nawabshah,Sukkur,bus,Niazi Express,Intercity Coach,950,238,218,true
+R134,Sukkur,Larkana,bus,Bilal Travels,Intercity Coach,500,103,83,true
+R135,Karachi,Larkana,bus,Niazi Express,Intercity Coach,1600,441,421,true
+R136,Sukkur,Rahim Yar Khan,bus,Bilal Travels,Intercity Coach,900,231,211,true
+R137,Rahim Yar Khan,Bahawalpur,bus,Niazi Express,Intercity Coach,950,245,225,true
+R138,Bahawalpur,Multan,bus,Bilal Travels,Intercity Coach,650,139,119,true
+R139,Multan,Khanewal,bus,Niazi Express,Intercity Coach,450,79,59,true
+R140,Khanewal,Sahiwal,bus,Bilal Travels,Intercity Coach,750,176,156,true
+R141,Sahiwal,Okara,bus,Niazi Express,Intercity Coach,400,67,47,true
+R142,Okara,Lahore,bus,Bilal Travels,Intercity Coach,750,173,153,true
+R143,Lahore,Gujrat,bus,Niazi Express,Intercity Coach,750,172,152,true
+R144,Lahore,Sargodha,bus,Bilal Travels,Intercity Coach,950,239,219,true
+R145,Faisalabad,Sargodha,bus,Niazi Express,Intercity Coach,600,128,108,true
+R146,Sargodha,Islamabad,bus,Bilal Travels,Intercity Coach,1000,258,238,true
+R147,Sargodha,Jhelum,bus,Niazi Express,Intercity Coach,800,198,178,true
+R148,Gujranwala,Sialkot City,bus,Bilal Travels,Intercity Coach,450,86,66,true
+R149,Gujranwala,Wazirabad,bus,Niazi Express,Intercity Coach,400,63,43,true
+R150,Wazirabad,Gujrat,bus,Bilal Travels,Intercity Coach,300,40,20,true
+R151,Wazirabad,Sialkot City,bus,Niazi Express,Intercity Coach,400,71,51,true
+R152,Gujrat,Jhelum,bus,Bilal Travels,Intercity Coach,450,87,67,true
+R153,Jhelum,Rawalpindi,bus,Niazi Express,Intercity Coach,650,145,125,true
+R154,Islamabad,Jhelum,bus,Bilal Travels,Intercity Coach,700,159,139,true
+R155,Islamabad,Gujrat,bus,Niazi Express,Intercity Coach,900,226,206,true
+R156,Faisalabad,Sahiwal,bus,Bilal Travels,Intercity Coach,600,128,108,true
+R157,Multan,Rahim Yar Khan,bus,Niazi Express,Intercity Coach,1200,317,297,true
+R158,Multan,Sahiwal,bus,Bilal Travels,Intercity Coach,950,235,215,true
+R159,Peshawar,Chitral,bus,Niazi Express,Intercity Coach,1350,494,308,true
+R160,Islamabad,Skardu,bus,Bilal Travels,Intercity Coach,1800,705,445,true
+R161,Gilgit,Skardu,bus,Niazi Express,Intercity Coach,1000,339,208,true
+R162,Karachi,Turbat,bus,Bilal Travels,Intercity Coach,2450,982,625,true
+R163,Gwadar,Turbat,bus,Niazi Express,Intercity Coach,900,302,183,true

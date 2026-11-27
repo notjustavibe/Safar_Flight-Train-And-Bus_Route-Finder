@@ -1,0 +1,36 @@
+city_id,city,lat,lng,country,iso2,admin_name,capital,population,population_proper,has_airport,airport_code,has_train_station,in_network
+1,Karachi,24.8600,67.0100,Pakistan,PK,Sindh,admin,20249000,14910352,true,KHI,true,true
+2,Lahore,31.5497,74.3436,Pakistan,PK,Punjab,admin,13004135,11126285,true,LHE,true,true
+3,Faisalabad,31.4180,73.0790,Pakistan,PK,Punjab,minor,3203846,3203846,true,LYP,true,true
+4,Rawalpindi,33.6007,73.0679,Pakistan,PK,Punjab,minor,2098231,2098231,false,,true,true
+5,Gujranwala,32.1500,74.1833,Pakistan,PK,Punjab,minor,2027001,2027001,false,,true,true
+6,Peshawar,34.0144,71.5675,Pakistan,PK,Khyber Pakhtunkhwa,admin,1970042,1970042,true,PEW,true,true
+7,Multan,30.1978,71.4711,Pakistan,PK,Punjab,minor,1871843,1871843,true,MUX,true,true
+8,Hyderabad City,25.3792,68.3683,Pakistan,PK,Sindh,minor,1732693,1732693,false,,true,true
+9,Kotla Qasim Khan,32.6806,73.9333,Pakistan,PK,Punjab,,1324264,3219375,false,,false,false
+10,Islamabad,33.6989,73.0369,Pakistan,PK,Islamabad,primary,1014825,1014825,true,ISB,true,true
+11,Quetta,30.1958,67.0172,Pakistan,PK,Balochistan,admin,1001205,1001205,true,UET,true,true
+12,Sialkot City,32.5000,74.5333,Pakistan,PK,Punjab,minor,591668,591668,true,SKT,true,true
+13,Cantonment,31.5167,74.3833,Pakistan,PK,Punjab,,374872,374872,false,,false,false
+14,Eminabad,32.0333,74.2667,Pakistan,PK,Punjab,,150646,150646,false,,false,false
+15,Charsadda,34.1453,71.7308,Pakistan,PK,Khyber Pakhtunkhwa,minor,105414,105414,false,,false,false
+16,Nasatta,34.1022,71.7964,Pakistan,PK,Khyber Pakhtunkhwa,,90200,90200,false,,false,false
+17,Shabqadar,34.2139,71.5552,Pakistan,PK,Khyber Pakhtunkhwa,,79029,79029,false,,false,false
+18,Masho Khel,33.9103,71.5025,Pakistan,PK,Khyber Pakhtunkhwa,,30492,30492,false,,false,false
+19,Sukkur,27.7052,68.8574,Pakistan,PK,Sindh,minor,500000,500000,true,SKZ,true,true
+20,Bahawalpur,29.3956,71.6836,Pakistan,PK,Punjab,minor,762000,762000,false,,true,true
+21,Rahim Yar Khan,28.4202,70.2952,Pakistan,PK,Punjab,minor,420000,420000,true,RYK,true,true
+22,Sargodha,32.0836,72.6711,Pakistan,PK,Punjab,minor,660000,660000,false,,true,true
+23,Sahiwal,30.6682,73.1114,Pakistan,PK,Punjab,minor,247000,247000,false,,true,true
+24,Okara,30.8138,73.4534,Pakistan,PK,Punjab,minor,223000,223000,false,,true,true
+25,Khanewal,30.3017,71.9321,Pakistan,PK,Punjab,minor,165000,165000,false,,true,true
+26,Jhelum,32.9345,73.7310,Pakistan,PK,Punjab,minor,190000,190000,false,,true,true
+27,Wazirabad,32.4423,74.1200,Pakistan,PK,Punjab,minor,130000,130000,false,,true,true
+28,Gujrat,32.5731,74.0750,Pakistan,PK,Punjab,minor,390000,390000,false,,true,true
+29,Larkana,27.5600,68.2264,Pakistan,PK,Sindh,minor,490000,490000,false,,true,true
+30,Nawabshah,26.2483,68.4097,Pakistan,PK,Sindh,minor,102000,102000,false,,true,true
+31,Chitral,35.8518,71.7864,Pakistan,PK,Khyber Pakhtunkhwa,minor,20000,20000,true,CJL,false,true
+32,Gwadar,25.1216,62.3254,Pakistan,PK,Balochistan,minor,90000,90000,true,GWD,false,true
+33,Turbat,26.0012,63.0544,Pakistan,PK,Balochistan,minor,150000,150000,true,TUK,false,true
+34,Skardu,35.2971,75.6333,Pakistan,PK,Gilgit-Baltistan,minor,25000,25000,true,KDU,false,true
+35,Gilgit,35.9208,74.3080,Pakistan,PK,Gilgit-Baltistan,admin,216000,216000,true,GIL,false,true

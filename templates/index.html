@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon %}
+
+{% block masthead %}
+<div class="wrap hero">
+  <h1>Flights, trains and coaches across Pakistan, on one timetable.</h1>
+  <p>Pick a date and a time. Safar lines up departures from {{ stats.cities }} cities and shows when you leave, where you change and when you arrive.</p>
+  <div style="text-align: right; height: 0; margin: 0; overflow: visible; position: relative; top: 0.25rem; font-size: 0.9rem; opacity: 0.85;">Made with ❤️ by Muhammad Qasim Ashfaq</div>
+</div>
+<div class="wrap panel-wrap">{% include "_form.html" %}</div>
+{% endblock %}
+
+{% block content %}
+<div class="wrap home">
+  <section class="home-block journeys" aria-labelledby="pj-h">
+    <h2 id="pj-h">Popular journeys</h2>
+    <ul class="journey-list">
+      {% for ex in examples %}
+      <li><a href="{{ url_for('search', **ex.params) }}">
+        <span class="j-title">{{ ex.title }}</span>
+        <span class="j-note">{{ ex.note }}</span></a></li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="home-block soon" aria-labelledby="soon-h">
+    <div class="block-head">
+      <h2 id="soon-h">Leaving {{ soon.city }} next</h2>
+      <a href="{{ url_for('timetable_page', city=soon.city) }}">Full departures board</a>
+    </div>
+    {% if soon.rows %}
+    <ol class="mini-board">
+      {% for r in soon.rows %}
+      <li class="mode-{{ r.mode }}">
+        <span class="mb-time num">{{ r.clock }}</span>
+        <span class="mb-mode" title="{{ r.mode_label }}">{{ icon(r.mode) }}</span>
+        <span class="mb-to"><strong>{{ r.to }}</strong><span>{{ r.carrier }}{% if r.number %} {{ r.number }}{% endif %}</span></span>
+        <span class="mb-fare num">from {{ r.fares[0].price|pkr }}</span>
+      </li>
+      {% endfor %}
+    </ol>
+    {% else %}
+    <p class="empty">No more departures from {{ soon.city }} today. <a href="{{ url_for('timetable_page', city=soon.city, date=soon.tomorrow) }}">See tomorrow’s board</a>.</p>
+    {% endif %}
+  </section>
+
+  <section class="home-block classes" id="classes" aria-labelledby="cl-h">
+    <h2 id="cl-h">Classes and fares</h2>
+    <p class="lede">Choose Economy, Premium or Business in the search. Each mode has its own cabins; this is what you get in each.</p>
+    <div class="class-grid">
+      {% for group in fare_overview %}
+      <div class="class-col mode-{{ group.mode }}">
+        <h3>{{ icon(group.mode) }}{{ mode_labels[group.mode] }}</h3>
+        <ul>
+          {% for c in group.classes %}
+          <li class="{{ 'extra' if c.tier == 0 }}">
+            <div class="c-head">
+              <strong>{{ c.name }}</strong>
+              <span class="c-price">{% if c.multiplier == 1 %}Base fare{% else %}{{ ((c.multiplier - 1) * 100)|round|int }}% above base{% endif %}</span>
+            </div>
+            <p>{{ c.perks|join(', ') }}{% if c.min_hours %}{% endif %}</p>
+            {% if c.tier == 0 %}<p class="c-note">Offered on trains of {{ c.min_hours }} hours or more, alongside the three standard classes.</p>{% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="home-block ranking" aria-labelledby="rk-h">
+    <h2 id="rk-h">How routes are sorted</h2>
+    <dl class="definitions">
+      {% for label, text in criteria_help %}<div><dt>{{ label }}</dt><dd>{{ text }}</dd></div>{% endfor %}
+    </dl>
+    <p class="note">Connections allow at least {{ min_connection.flight }} minutes between flights, {{ min_connection.train }} between trains, {{ min_connection.bus }} between coaches, and {{ penalty }} minutes when you change from one mode to another.</p>
+  </section>
+</div>
+{% endblock %}

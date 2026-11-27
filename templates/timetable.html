@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon %}
+{% block title %}{% if board %}Departures from {{ board.city }}, {{ board.date_label }}{% else %}Departures{% endif %} – Safar{% endblock %}
+
+{% block masthead %}
+<div class="wrap panel-wrap compact">
+  <form class="search-panel board-form" action="{{ url_for('timetable_page') }}" method="get">
+    <div class="field">
+      <label for="city">Departures from</label>
+      <select id="city" name="city">
+        {% for c in cities %}<option value="{{ c.name }}" {{ 'selected' if board and c.name == board.city }}>{{ c.name }}</option>{% endfor %}
+      </select>
+    </div>
+    <div class="field">
+      <label for="to">Going to</label>
+      <select id="to" name="to">
+        <option value="">All destinations</option>
+        {% if board %}{% for d in board.destinations %}<option value="{{ d }}" {{ 'selected' if d == board.to }}>{{ d }}</option>{% endfor %}{% endif %}
+      </select>
+    </div>
+    <div class="field">
+      <label for="bdate">Date</label>
+      <input id="bdate" type="date" name="date" value="{{ board.date.isoformat() if board else today }}" min="{{ today }}" max="{{ max_date }}">
+    </div>
+    <fieldset class="field">
+      <legend>Mode</legend>
+      <div class="segmented">
+        {% set current = board.mode if board else 'all' %}
+        <label class="seg"><input type="radio" name="mode" value="all" {{ 'checked' if current == 'all' }}><span>All</span></label>
+        {% for m in all_modes %}
+        <label class="seg"><input type="radio" name="mode" value="{{ m }}" {{ 'checked' if current == m }}><span>{{ icon(m) }}<span class="seg-text">{{ mode_labels[m] }}</span></span></label>
+        {% endfor %}
+      </div>
+    </fieldset>
+    <div class="f-submit"><button class="btn primary" type="submit">Show departures</button></div>
+  </form>
+</div>
+{% endblock %}
+
+{% block content %}
+<div class="wrap board-page">
+{% if error %}
+  <div class="alert" role="alert">{{ icon('info') }}<div><h1>Can’t show this board</h1><p>{{ error }}</p></div></div>
+{% else %}
+  <div class="result-head">
+    <div>
+      <h1>Departures from {{ board.city }}{% if board.to %} to {{ board.to }}{% endif %}</h1>
+      <p class="result-sub">{{ board.date_label }}. {{ board.rows|length }} departure{{ 's' if board.rows|length != 1 }}{% if board.mode != 'all' %} by {{ mode_labels[board.mode]|lower }}{% endif %}. Times are local.</p>
+    </div>
+  </div>
+
+  {% if not board.has_routes %}
+  <p class="notice">{{ icon('info') }}<span>{{ board.city }} has no scheduled services.{% if board.hub %} The nearest big city is
+    <a href="{{ url_for('timetable_page', city=board.hub[0].name, date=board.date.isoformat()) }}">{{ board.hub[0].name }}</a>, about {{ board.hub[1]|round|int }} km away.{% endif %}</span></p>
+  {% elif not board.rows %}
+  <p class="notice">{{ icon('info') }}<span>Nothing runs on this day with these filters. Try another date or mode.</span></p>
+  {% else %}
+  <div class="board" role="table" aria-label="Departures">
+    <div class="board-row board-headrow" role="row">
+      <span role="columnheader">Time</span><span role="columnheader">Destination</span><span role="columnheader">Service</span>
+      <span role="columnheader">Journey</span><span role="columnheader">Arrives</span><span role="columnheader" class="r">Fares</span><span role="columnheader"></span>
+    </div>
+    {% set ns = namespace(marked=false) %}
+    {% for r in board.rows %}
+      {% if board.is_today and not ns.marked and r.minute >= board.now %}
+        {% set ns.marked = true %}
+        {% if not loop.first %}<div class="board-now" role="row"><span role="cell">Now {{ board.now|clock }}</span></div>{% endif %}
+      {% endif %}
+      <div class="board-row mode-{{ r.mode }} {{ 'is-past' if board.is_today and r.minute < board.now }}" role="row">
+        <span class="b-time num" role="cell">{{ r.clock }}</span>
+        <span class="b-to" role="cell"><strong>{{ r.to }}</strong></span>
+        <span class="b-service" role="cell">{{ icon(r.mode) }}<span><strong>{{ r.number or r.mode_label }}</strong>{{ r.carrier }}{% if not r.days == 'Daily' %}<em>Runs {{ r.days }}</em>{% endif %}</span></span>
+        <span class="b-dur num" role="cell">{{ r.duration|hm }}</span>
+        <span class="b-arr num" role="cell">{{ r.arrive|clock }}{% if r.arrive|dayplus %}<sup>+{{ r.arrive|dayplus }}</sup>{% endif %}</span>
+        <span class="b-fares" role="cell">
+          {% for f in r.fares %}<span class="bf"><span>{{ f.name }}</span><strong class="num">{{ f.price|pkr }}</strong></span>{% endfor %}
+        </span>
+        <span class="b-go" role="cell"><a class="btn small" href="{{ url_for('search', source=board.city, destination=r.to, date=board.date.isoformat(), time=r.clock, modes=r.mode, criterion='earliest', k=1) }}" aria-label="Plan {{ board.city }} to {{ r.to }} at {{ r.clock }}">Plan</a></span>
+      </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+{% endif %}
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  // Today's board: hide departures that have already left behind a button.
+  (function () {
+    var board = document.querySelector('.board');
+    var past = board ? board.querySelectorAll('.board-row.is-past') : [];
+    if (!past.length) return;
+    board.classList.add('hide-past');
+    var row = document.createElement('div');
+    row.className = 'board-earlier';
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'btn small';
+    btn.textContent = 'Show ' + past.length + ' earlier departure' + (past.length > 1 ? 's' : '');
+    btn.addEventListener('click', function () {
+      var hidden = board.classList.toggle('hide-past');
+      btn.textContent = hidden ? 'Show ' + past.length + ' earlier departure' + (past.length > 1 ? 's' : '') : 'Hide earlier departures';
+    });
+    row.appendChild(btn);
+    board.querySelector('.board-headrow').after(row);
+  })();
+  // Changing the city reloads the board so the destination list matches.
+  (function () {
+    var city = document.getElementById('city');
+    if (city) city.addEventListener('change', function () {
+      document.getElementById('to').value = '';
+      city.form.requestSubmit ? city.form.requestSubmit() : city.form.submit();
+    });
+  })();
+</script>
+{% endblock %}

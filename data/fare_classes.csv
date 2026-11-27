@@ -1,0 +1,11 @@
+mode,code,name,tier,multiplier,min_duration_min,perks
+flight,Y,Economy,1,1.00,0,20 kg checked bag; snack and water
+flight,W,Premium Economy,2,1.45,0,30 kg bag; extra legroom; priority check-in
+flight,J,Business,3,2.40,0,40 kg bag; lounge access; wide seat and hot meal
+train,ECO,Economy,1,1.00,0,Reserved seat; fan-cooled coach
+train,ACS,AC Standard,2,2.00,0,Air-conditioned coach; reclining seat
+train,ACB,AC Business,3,2.80,0,Four-berth AC cabin; bedding on request
+train,SLP,AC Sleeper,0,3.50,480,Two-berth private cabin with bedding; journeys over 8 hours only
+bus,STD,Standard,1,1.00,0,2+2 seating; air conditioning; water
+bus,EXE,Executive,2,1.40,0,2+1 reclining seats; snack; charging point
+bus,BUS,Business,3,1.90,0,Wide leather recliner; meal; on-board host

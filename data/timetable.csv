@@ -1,0 +1,1068 @@
+route_id,from,depart,days,number
+R001,Karachi,06:55,Daily,PK-300
+R001,Karachi,11:50,Daily,PK-302
+R001,Karachi,16:50,Daily,PK-304
+R001,Karachi,21:10,Daily,PK-306
+R001,Lahore,06:35,Daily,PK-301
+R001,Lahore,12:35,Daily,PK-303
+R001,Lahore,15:35,Daily,PK-305
+R001,Lahore,18:55,Daily,PK-307
+R002,Karachi,08:30,Daily,PA-308
+R002,Karachi,11:55,Daily,PA-310
+R002,Karachi,20:15,Daily,PA-312
+R002,Lahore,10:05,Daily,PA-309
+R002,Lahore,12:35,Daily,PA-311
+R002,Lahore,19:35,Daily,PA-313
+R003,Karachi,07:50,Daily,PA-316
+R003,Karachi,14:20,Daily,PA-318
+R003,Karachi,20:10,Daily,PA-320
+R003,Islamabad,09:25,Daily,PA-317
+R003,Islamabad,14:00,Daily,PA-319
+R003,Islamabad,20:35,Daily,PA-321
+R004,Karachi,08:40,Daily,ER-324
+R004,Karachi,14:50,Daily,ER-326
+R004,Karachi,20:35,Daily,ER-328
+R004,Islamabad,07:20,Daily,ER-325
+R004,Islamabad,14:50,Daily,ER-327
+R004,Islamabad,20:40,Daily,ER-329
+R005,Karachi,08:20,Daily,ER-332
+R005,Karachi,18:05,Daily,ER-334
+R005,Peshawar,08:05,Daily,ER-333
+R005,Peshawar,16:05,Daily,ER-335
+R006,Karachi,09:35,Daily,PF-340
+R006,Karachi,20:20,Daily,PF-342
+R006,Multan,07:10,Daily,PF-341
+R006,Multan,15:30,Daily,PF-343
+R007,Karachi,11:50,Daily,PK-348
+R007,Karachi,15:20,Daily,PK-350
+R007,Quetta,09:45,Daily,PK-349
+R007,Quetta,19:55,Daily,PK-351
+R008,Karachi,09:00,Daily,PA-356
+R008,Karachi,15:20,Daily,PA-358
+R008,Faisalabad,09:25,Daily,PA-357
+R008,Faisalabad,17:20,Daily,PA-359
+R009,Karachi,07:35,Daily,ER-364
+R009,Karachi,15:20,Daily,ER-366
+R009,Sialkot City,08:20,Daily,ER-365
+R009,Sialkot City,19:35,Daily,ER-367
+R010,Karachi,07:15,Daily,PF-372
+R010,Karachi,18:35,Daily,PF-374
+R010,Sukkur,07:00,Daily,PF-373
+R010,Sukkur,18:55,Daily,PF-375
+R011,Karachi,16:35,Mon Tue Thu Sat,PK-380
+R011,Gwadar,13:25,Mon Wed Fri Sun,PK-381
+R012,Karachi,18:30,Tue Thu Sat,PA-388
+R012,Turbat,18:50,Mon Wed Fri Sun,PA-389
+R013,Karachi,08:50,Daily,ER-396
+R013,Karachi,17:25,Daily,ER-398
+R013,Rahim Yar Khan,12:10,Daily,ER-397
+R013,Rahim Yar Khan,18:20,Daily,ER-399
+R014,Lahore,09:30,Daily,PF-404
+R014,Lahore,13:25,Daily,PF-406
+R014,Lahore,18:55,Daily,PF-408
+R014,Islamabad,06:40,Daily,PF-405
+R014,Islamabad,13:10,Daily,PF-407
+R014,Islamabad,18:50,Daily,PF-409
+R015,Lahore,10:55,Daily,PK-412
+R015,Lahore,20:10,Daily,PK-414
+R015,Peshawar,10:35,Daily,PK-413
+R015,Peshawar,19:40,Daily,PK-415
+R016,Lahore,12:20,Daily,PA-420
+R016,Lahore,18:40,Daily,PA-422
+R016,Quetta,08:10,Daily,PA-421
+R016,Quetta,18:40,Daily,PA-423
+R017,Lahore,06:55,Daily,ER-428
+R017,Lahore,18:35,Daily,ER-430
+R017,Multan,07:45,Daily,ER-429
+R017,Multan,15:10,Daily,ER-431
+R018,Lahore,07:15,Daily,PF-436
+R018,Lahore,17:40,Daily,PF-438
+R018,Sukkur,06:50,Daily,PF-437
+R018,Sukkur,19:10,Daily,PF-439
+R019,Islamabad,08:05,Daily,PK-444
+R019,Islamabad,15:15,Daily,PK-446
+R019,Quetta,10:35,Daily,PK-445
+R019,Quetta,16:15,Daily,PK-447
+R020,Islamabad,08:45,Daily,PA-452
+R020,Islamabad,16:50,Daily,PA-454
+R020,Multan,10:30,Daily,PA-453
+R020,Multan,18:50,Daily,PA-455
+R021,Islamabad,07:00,Daily,ER-460
+R021,Islamabad,18:00,Daily,ER-462
+R021,Sialkot City,08:00,Daily,ER-461
+R021,Sialkot City,15:05,Daily,ER-463
+R022,Islamabad,11:15,Tue Thu Sat,PF-468
+R022,Gwadar,14:10,Tue Thu Sat,PF-469
+R023,Islamabad,07:45,Daily,PK-476
+R023,Islamabad,10:25,Daily,PK-478
+R023,Skardu,08:45,Daily,PK-477
+R023,Skardu,10:45,Daily,PK-479
+R024,Islamabad,08:45,Daily,PA-484
+R024,Islamabad,10:55,Daily,PA-486
+R024,Gilgit,07:15,Daily,PA-485
+R024,Gilgit,10:20,Daily,PA-487
+R025,Islamabad,08:15,Wed Fri Sun,ER-492
+R025,Chitral,08:40,Mon Wed Fri Sun,ER-493
+R026,Islamabad,12:20,Daily,PF-500
+R026,Islamabad,17:55,Daily,PF-502
+R026,Rahim Yar Khan,07:35,Daily,PF-501
+R026,Rahim Yar Khan,19:00,Daily,PF-503
+R027,Peshawar,10:10,Mon Wed Fri Sun,PK-508
+R027,Chitral,10:10,Tue Thu Sat,PK-509
+R028,Quetta,15:20,Mon Wed Fri Sun,PA-516
+R028,Gwadar,18:15,Tue Thu Sat,PA-517
+R029,Quetta,14:35,Wed Fri Sun,ER-524
+R029,Turbat,16:55,Mon Tue Thu Sat,ER-525
+R030,Gwadar,17:10,Mon Wed Fri Sun,PF-532
+R030,Turbat,11:45,Mon Tue Thu Sat,PF-533
+R031,Lahore,07:40,Daily,PK-540
+R031,Lahore,19:50,Daily,PK-542
+R031,Rahim Yar Khan,08:50,Daily,PK-541
+R031,Rahim Yar Khan,16:00,Daily,PK-543
+R032,Karachi,08:40,Daily,3UP
+R032,Karachi,18:45,Daily,103UP
+R032,Lahore,06:50,Daily,4DN
+R032,Lahore,22:25,Daily,104DN
+R033,Karachi,06:15,Daily,5UP
+R033,Karachi,21:50,Daily,105UP
+R033,Rawalpindi,09:25,Daily,6DN
+R033,Rawalpindi,19:45,Daily,106DN
+R034,Karachi,07:40,Daily,7UP
+R034,Karachi,20:55,Daily,107UP
+R034,Multan,08:45,Daily,8DN
+R034,Multan,17:05,Daily,108DN
+R035,Karachi,09:25,Daily,9UP
+R035,Karachi,12:25,Daily,109UP
+R035,Karachi,18:35,Daily,209UP
+R035,Sukkur,09:20,Daily,10DN
+R035,Sukkur,12:20,Daily,110DN
+R035,Sukkur,19:45,Daily,210DN
+R036,Karachi,06:25,Daily,11UP
+R036,Karachi,19:25,Daily,111UP
+R036,Quetta,09:30,Daily,12DN
+R036,Quetta,22:10,Daily,112DN
+R037,Lahore,07:25,Daily,13UP
+R037,Lahore,12:05,Daily,113UP
+R037,Lahore,18:15,Daily,213UP
+R037,Rawalpindi,06:35,Daily,14DN
+R037,Rawalpindi,14:35,Daily,114DN
+R037,Rawalpindi,17:50,Daily,214DN
+R038,Lahore,08:20,Daily,16DN
+R038,Lahore,14:15,Daily,116DN
+R038,Lahore,17:15,Daily,216DN
+R038,Multan,07:15,Daily,15UP
+R038,Multan,12:35,Daily,115UP
+R038,Multan,17:25,Daily,215UP
+R039,Lahore,06:50,Daily,17UP
+R039,Lahore,11:45,Daily,117UP
+R039,Lahore,18:30,Daily,217UP
+R039,Peshawar,06:10,Daily,18DN
+R039,Peshawar,14:30,Daily,118DN
+R039,Peshawar,18:40,Daily,218DN
+R040,Lahore,07:35,Daily,20DN
+R040,Lahore,12:10,Daily,120DN
+R040,Lahore,19:20,Daily,220DN
+R040,Faisalabad,07:05,Daily,19UP
+R040,Faisalabad,14:25,Daily,119UP
+R040,Faisalabad,19:40,Daily,219UP
+R041,Quetta,06:15,Daily,22DN
+R041,Quetta,13:40,Daily,122DN
+R041,Quetta,16:40,Daily,222DN
+R041,Sukkur,08:05,Daily,21UP
+R041,Sukkur,12:00,Daily,121UP
+R041,Sukkur,16:50,Daily,221UP
+R042,Sukkur,07:45,Daily,23UP
+R042,Sukkur,12:10,Daily,123UP
+R042,Sukkur,19:15,Daily,223UP
+R042,Multan,07:45,Daily,24DN
+R042,Multan,13:00,Daily,124DN
+R042,Multan,16:50,Daily,224DN
+R043,Multan,06:15,Daily,25UP
+R043,Multan,12:15,Daily,125UP
+R043,Multan,19:50,Daily,225UP
+R043,Rawalpindi,06:10,Daily,26DN
+R043,Rawalpindi,12:10,Daily,126DN
+R043,Rawalpindi,17:05,Daily,226DN
+R044,Karachi,10:00,Daily,27UP
+R044,Karachi,18:50,Daily,127UP
+R044,Hyderabad City,09:10,Daily,28DN
+R044,Hyderabad City,17:25,Daily,128DN
+R045,Hyderabad City,07:25,Daily,29UP
+R045,Hyderabad City,12:10,Daily,129UP
+R045,Hyderabad City,17:20,Daily,229UP
+R045,Nawabshah,08:05,Daily,30DN
+R045,Nawabshah,11:20,Daily,130DN
+R045,Nawabshah,16:40,Daily,230DN
+R046,Nawabshah,08:15,Daily,31UP
+R046,Nawabshah,14:00,Daily,131UP
+R046,Sukkur,09:30,Daily,32DN
+R046,Sukkur,15:45,Daily,132DN
+R047,Sukkur,07:35,Daily,34DN
+R047,Sukkur,09:50,Daily,134DN
+R047,Sukkur,13:40,Daily,234DN
+R047,Sukkur,19:25,Daily,334DN
+R047,Larkana,07:30,Daily,33UP
+R047,Larkana,12:15,Daily,133UP
+R047,Larkana,14:15,Daily,233UP
+R047,Larkana,18:35,Daily,333UP
+R048,Sukkur,07:45,Daily,35UP
+R048,Sukkur,14:20,Daily,135UP
+R048,Rahim Yar Khan,10:45,Daily,36DN
+R048,Rahim Yar Khan,14:40,Daily,136DN
+R049,Rahim Yar Khan,07:10,Daily,37UP
+R049,Rahim Yar Khan,17:50,Daily,137UP
+R049,Bahawalpur,06:25,Daily,38DN
+R049,Bahawalpur,14:25,Daily,138DN
+R050,Bahawalpur,09:15,Daily,39UP
+R050,Bahawalpur,14:30,Daily,139UP
+R050,Bahawalpur,18:10,Daily,239UP
+R050,Multan,08:45,Daily,40DN
+R050,Multan,11:10,Daily,140DN
+R050,Multan,17:25,Daily,240DN
+R051,Multan,07:30,Daily,41UP
+R051,Multan,11:00,Daily,141UP
+R051,Multan,14:35,Daily,241UP
+R051,Multan,19:15,Daily,341UP
+R051,Khanewal,07:10,Daily,42DN
+R051,Khanewal,11:50,Daily,142DN
+R051,Khanewal,13:50,Daily,242DN
+R051,Khanewal,18:55,Daily,342DN
+R052,Khanewal,07:25,Daily,43UP
+R052,Khanewal,13:20,Daily,143UP
+R052,Khanewal,19:25,Daily,243UP
+R052,Sahiwal,07:50,Daily,44DN
+R052,Sahiwal,13:45,Daily,144DN
+R052,Sahiwal,17:40,Daily,244DN
+R053,Sahiwal,08:15,Daily,45UP
+R053,Sahiwal,11:15,Daily,145UP
+R053,Sahiwal,13:30,Daily,245UP
+R053,Sahiwal,18:55,Daily,345UP
+R053,Okara,06:35,Daily,46DN
+R053,Okara,12:05,Daily,146DN
+R053,Okara,15:20,Daily,246DN
+R053,Okara,18:00,Daily,346DN
+R054,Okara,07:10,Daily,47UP
+R054,Okara,14:00,Daily,147UP
+R054,Okara,18:35,Daily,247UP
+R054,Lahore,09:00,Daily,48DN
+R054,Lahore,12:45,Daily,148DN
+R054,Lahore,16:10,Daily,248DN
+R055,Lahore,08:50,Daily,49UP
+R055,Lahore,11:30,Daily,149UP
+R055,Lahore,16:40,Daily,249UP
+R055,Gujranwala,08:30,Daily,50DN
+R055,Gujranwala,12:15,Daily,150DN
+R055,Gujranwala,16:50,Daily,250DN
+R056,Gujranwala,06:20,Daily,51UP
+R056,Gujranwala,11:00,Daily,151UP
+R056,Gujranwala,14:45,Daily,251UP
+R056,Gujranwala,19:00,Daily,351UP
+R056,Wazirabad,06:20,Daily,52DN
+R056,Wazirabad,12:00,Daily,152DN
+R056,Wazirabad,14:10,Daily,252DN
+R056,Wazirabad,18:20,Daily,352DN
+R057,Wazirabad,07:25,Daily,53UP
+R057,Wazirabad,11:45,Daily,153UP
+R057,Wazirabad,14:05,Daily,253UP
+R057,Wazirabad,19:30,Daily,353UP
+R057,Gujrat,06:25,Daily,54DN
+R057,Gujrat,11:00,Daily,154DN
+R057,Gujrat,15:20,Daily,254DN
+R057,Gujrat,19:15,Daily,354DN
+R058,Wazirabad,07:10,Daily,55UP
+R058,Wazirabad,11:25,Daily,155UP
+R058,Wazirabad,15:35,Daily,255UP
+R058,Wazirabad,18:25,Daily,355UP
+R058,Sialkot City,06:50,Daily,56DN
+R058,Sialkot City,10:20,Daily,156DN
+R058,Sialkot City,14:30,Daily,256DN
+R058,Sialkot City,17:45,Daily,356DN
+R059,Gujrat,08:20,Daily,57UP
+R059,Gujrat,11:00,Daily,157UP
+R059,Gujrat,15:40,Daily,257UP
+R059,Gujrat,19:10,Daily,357UP
+R059,Jhelum,06:15,Daily,58DN
+R059,Jhelum,10:50,Daily,158DN
+R059,Jhelum,14:50,Daily,258DN
+R059,Jhelum,18:40,Daily,358DN
+R060,Jhelum,06:10,Daily,59UP
+R060,Jhelum,13:50,Daily,159UP
+R060,Jhelum,18:15,Daily,259UP
+R060,Rawalpindi,09:00,Daily,60DN
+R060,Rawalpindi,13:30,Daily,160DN
+R060,Rawalpindi,17:00,Daily,260DN
+R061,Rawalpindi,07:00,Daily,61UP
+R061,Rawalpindi,09:40,Daily,161UP
+R061,Rawalpindi,13:45,Daily,261UP
+R061,Rawalpindi,18:35,Daily,361UP
+R061,Islamabad,07:05,Daily,62DN
+R061,Islamabad,10:00,Daily,162DN
+R061,Islamabad,13:50,Daily,262DN
+R061,Islamabad,19:20,Daily,362DN
+R062,Rawalpindi,10:30,Daily,63UP
+R062,Rawalpindi,14:30,Daily,163UP
+R062,Peshawar,10:55,Daily,64DN
+R062,Peshawar,14:10,Daily,164DN
+R063,Faisalabad,08:40,Daily,65UP
+R063,Faisalabad,12:35,Daily,165UP
+R063,Faisalabad,18:45,Daily,265UP
+R063,Sargodha,08:00,Daily,66DN
+R063,Sargodha,12:55,Daily,166DN
+R063,Sargodha,18:40,Daily,266DN
+R064,Faisalabad,11:10,Daily,68DN
+R064,Faisalabad,14:55,Daily,168DN
+R064,Khanewal,10:40,Daily,67UP
+R064,Khanewal,14:10,Daily,167UP
+R065,Faisalabad,07:05,Daily,69UP
+R065,Faisalabad,13:25,Daily,169UP
+R065,Faisalabad,18:55,Daily,269UP
+R065,Gujranwala,09:25,Daily,70DN
+R065,Gujranwala,13:30,Daily,170DN
+R065,Gujranwala,19:20,Daily,270DN
+R066,Karachi,06:15,Daily,
+R066,Karachi,08:00,Daily,
+R066,Karachi,09:45,Daily,
+R066,Karachi,12:30,Daily,
+R066,Karachi,14:45,Daily,
+R066,Karachi,16:45,Daily,
+R066,Karachi,19:15,Daily,
+R066,Karachi,21:00,Daily,
+R066,Hyderabad City,06:00,Daily,
+R066,Hyderabad City,09:00,Daily,
+R066,Hyderabad City,11:45,Daily,
+R066,Hyderabad City,16:00,Daily,
+R066,Hyderabad City,18:45,Daily,
+R066,Hyderabad City,22:15,Daily,
+R067,Karachi,07:45,Daily,
+R067,Karachi,09:15,Daily,
+R067,Karachi,13:15,Daily,
+R067,Karachi,17:30,Daily,
+R067,Karachi,21:45,Daily,
+R067,Hyderabad City,06:00,Daily,
+R067,Hyderabad City,09:45,Daily,
+R067,Hyderabad City,14:45,Daily,
+R067,Hyderabad City,17:00,Daily,
+R067,Hyderabad City,20:45,Daily,
+R068,Karachi,06:45,Daily,
+R068,Karachi,09:00,Daily,
+R068,Karachi,11:15,Daily,
+R068,Karachi,14:30,Daily,
+R068,Karachi,17:00,Daily,
+R068,Karachi,18:30,Daily,
+R068,Karachi,21:15,Daily,
+R068,Hyderabad City,05:15,Daily,
+R068,Hyderabad City,09:15,Daily,
+R068,Hyderabad City,12:15,Daily,
+R068,Hyderabad City,14:30,Daily,
+R068,Hyderabad City,16:00,Daily,
+R068,Hyderabad City,19:30,Daily,
+R068,Hyderabad City,22:15,Daily,
+R069,Karachi,07:45,Daily,
+R069,Karachi,16:30,Daily,
+R069,Karachi,20:15,Daily,
+R069,Lahore,08:30,Daily,
+R069,Lahore,16:00,Daily,
+R069,Lahore,21:00,Daily,
+R070,Karachi,07:15,Daily,
+R070,Karachi,21:45,Daily,
+R070,Lahore,07:30,Daily,
+R070,Lahore,20:00,Daily,
+R071,Karachi,07:45,Daily,
+R071,Karachi,15:15,Daily,
+R071,Karachi,21:00,Daily,
+R071,Lahore,10:00,Daily,
+R071,Lahore,15:00,Daily,
+R071,Lahore,21:00,Daily,
+R072,Karachi,09:15,Daily,
+R072,Karachi,15:00,Daily,
+R072,Karachi,22:15,Daily,
+R072,Islamabad,07:45,Daily,
+R072,Islamabad,15:15,Daily,
+R072,Islamabad,21:00,Daily,
+R073,Karachi,07:45,Daily,
+R073,Karachi,21:15,Daily,
+R073,Islamabad,07:30,Daily,
+R073,Islamabad,23:00,Daily,
+R074,Karachi,09:15,Daily,
+R074,Karachi,14:45,Daily,
+R074,Karachi,22:00,Daily,
+R074,Islamabad,08:45,Daily,
+R074,Islamabad,15:45,Daily,
+R074,Islamabad,20:00,Daily,
+R075,Lahore,05:45,Daily,
+R075,Lahore,09:00,Daily,
+R075,Lahore,10:30,Daily,
+R075,Lahore,13:15,Daily,
+R075,Lahore,16:45,Daily,
+R075,Lahore,19:45,Daily,
+R075,Lahore,21:30,Daily,
+R075,Islamabad,05:30,Daily,
+R075,Islamabad,09:15,Daily,
+R075,Islamabad,12:15,Daily,
+R075,Islamabad,15:30,Daily,
+R075,Islamabad,18:15,Daily,
+R075,Islamabad,20:15,Daily,
+R076,Lahore,09:00,Daily,
+R076,Lahore,23:00,Daily,
+R076,Islamabad,07:45,Daily,
+R076,Islamabad,20:45,Daily,
+R077,Lahore,09:30,Daily,
+R077,Lahore,14:30,Daily,
+R077,Lahore,22:15,Daily,
+R077,Islamabad,09:30,Daily,
+R077,Islamabad,15:15,Daily,
+R077,Islamabad,20:00,Daily,
+R078,Lahore,07:15,Daily,
+R078,Lahore,09:45,Daily,
+R078,Lahore,11:30,Daily,
+R078,Lahore,16:00,Daily,
+R078,Lahore,18:30,Daily,
+R078,Lahore,22:15,Daily,
+R078,Faisalabad,07:00,Daily,
+R078,Faisalabad,09:00,Daily,
+R078,Faisalabad,11:45,Daily,
+R078,Faisalabad,14:15,Daily,
+R078,Faisalabad,16:00,Daily,
+R078,Faisalabad,18:45,Daily,
+R078,Faisalabad,22:00,Daily,
+R079,Lahore,06:30,Daily,
+R079,Lahore,12:15,Daily,
+R079,Lahore,16:00,Daily,
+R079,Lahore,21:30,Daily,
+R079,Faisalabad,07:45,Daily,
+R079,Faisalabad,13:15,Daily,
+R079,Faisalabad,17:45,Daily,
+R080,Lahore,05:15,Daily,
+R080,Lahore,08:45,Daily,
+R080,Lahore,11:00,Daily,
+R080,Lahore,13:15,Daily,
+R080,Lahore,15:00,Daily,
+R080,Lahore,17:45,Daily,
+R080,Lahore,20:15,Daily,
+R080,Lahore,21:45,Daily,
+R080,Faisalabad,07:00,Daily,
+R080,Faisalabad,08:30,Daily,
+R080,Faisalabad,11:30,Daily,
+R080,Faisalabad,13:15,Daily,
+R080,Faisalabad,17:00,Daily,
+R080,Faisalabad,18:30,Daily,
+R080,Faisalabad,22:15,Daily,
+R081,Lahore,05:30,Daily,
+R081,Lahore,08:15,Daily,
+R081,Lahore,11:15,Daily,
+R081,Lahore,14:45,Daily,
+R081,Lahore,16:15,Daily,
+R081,Lahore,19:30,Daily,
+R081,Lahore,21:30,Daily,
+R081,Sialkot City,06:45,Daily,
+R081,Sialkot City,09:00,Daily,
+R081,Sialkot City,10:30,Daily,
+R081,Sialkot City,13:15,Daily,
+R081,Sialkot City,14:45,Daily,
+R081,Sialkot City,16:45,Daily,
+R081,Sialkot City,19:45,Daily,
+R081,Sialkot City,22:30,Daily,
+R082,Lahore,05:30,Daily,
+R082,Lahore,09:00,Daily,
+R082,Lahore,13:30,Daily,
+R082,Lahore,18:00,Daily,
+R082,Lahore,21:15,Daily,
+R082,Sialkot City,09:30,Daily,
+R082,Sialkot City,15:00,Daily,
+R082,Sialkot City,18:00,Daily,
+R083,Lahore,06:00,Daily,
+R083,Lahore,08:00,Daily,
+R083,Lahore,10:00,Daily,
+R083,Lahore,12:45,Daily,
+R083,Lahore,15:30,Daily,
+R083,Lahore,17:15,Daily,
+R083,Lahore,18:45,Daily,
+R083,Lahore,21:15,Daily,
+R083,Sialkot City,05:30,Daily,
+R083,Sialkot City,08:45,Daily,
+R083,Sialkot City,11:30,Daily,
+R083,Sialkot City,13:45,Daily,
+R083,Sialkot City,16:45,Daily,
+R083,Sialkot City,19:15,Daily,
+R083,Sialkot City,21:30,Daily,
+R084,Islamabad,06:45,Daily,
+R084,Islamabad,08:30,Daily,
+R084,Islamabad,12:30,Daily,
+R084,Islamabad,14:45,Daily,
+R084,Islamabad,17:30,Daily,
+R084,Islamabad,21:00,Daily,
+R084,Peshawar,06:00,Daily,
+R084,Peshawar,08:15,Daily,
+R084,Peshawar,11:15,Daily,
+R084,Peshawar,13:30,Daily,
+R084,Peshawar,15:00,Daily,
+R084,Peshawar,17:45,Daily,
+R084,Peshawar,19:15,Daily,
+R084,Peshawar,22:30,Daily,
+R085,Islamabad,07:00,Daily,
+R085,Islamabad,09:00,Daily,
+R085,Islamabad,14:15,Daily,
+R085,Islamabad,17:15,Daily,
+R085,Islamabad,20:45,Daily,
+R085,Peshawar,06:30,Daily,
+R085,Peshawar,13:00,Daily,
+R085,Peshawar,19:30,Daily,
+R086,Islamabad,05:45,Daily,
+R086,Islamabad,09:00,Daily,
+R086,Islamabad,11:45,Daily,
+R086,Islamabad,14:30,Daily,
+R086,Islamabad,16:00,Daily,
+R086,Islamabad,18:45,Daily,
+R086,Islamabad,20:45,Daily,
+R086,Peshawar,06:45,Daily,
+R086,Peshawar,09:30,Daily,
+R086,Peshawar,11:15,Daily,
+R086,Peshawar,13:15,Daily,
+R086,Peshawar,16:45,Daily,
+R086,Peshawar,19:00,Daily,
+R086,Peshawar,22:15,Daily,
+R087,Lahore,07:30,Daily,
+R087,Lahore,15:30,Daily,
+R087,Lahore,20:15,Daily,
+R087,Multan,10:00,Daily,
+R087,Multan,15:00,Daily,
+R087,Multan,23:00,Daily,
+R088,Lahore,07:30,Daily,
+R088,Lahore,21:30,Daily,
+R088,Multan,08:45,Daily,
+R088,Multan,22:00,Daily,
+R089,Lahore,07:00,Daily,
+R089,Lahore,14:45,Daily,
+R089,Lahore,21:00,Daily,
+R089,Multan,08:00,Daily,
+R089,Multan,14:45,Daily,
+R089,Multan,21:30,Daily,
+R090,Karachi,08:30,Daily,
+R090,Karachi,16:30,Daily,
+R090,Karachi,21:15,Daily,
+R090,Multan,09:30,Daily,
+R090,Multan,14:15,Daily,
+R090,Multan,21:00,Daily,
+R091,Karachi,08:45,Daily,
+R091,Karachi,22:00,Daily,
+R091,Multan,08:00,Daily,
+R091,Multan,21:45,Daily,
+R092,Karachi,09:30,Daily,
+R092,Karachi,14:45,Daily,
+R092,Karachi,22:45,Daily,
+R092,Faisalabad,07:30,Daily,
+R092,Faisalabad,15:15,Daily,
+R092,Faisalabad,21:30,Daily,
+R093,Karachi,07:45,Daily,
+R093,Karachi,22:15,Daily,
+R093,Faisalabad,07:15,Daily,
+R093,Faisalabad,21:30,Daily,
+R094,Karachi,07:15,Daily,
+R094,Karachi,15:15,Daily,
+R094,Karachi,21:00,Daily,
+R094,Peshawar,09:45,Daily,
+R094,Peshawar,14:30,Daily,
+R094,Peshawar,21:30,Daily,
+R095,Karachi,09:15,Daily,
+R095,Karachi,23:15,Daily,
+R095,Peshawar,08:45,Daily,
+R095,Peshawar,20:30,Daily,
+R096,Karachi,07:15,Daily,
+R096,Karachi,15:00,Daily,
+R096,Karachi,20:30,Daily,
+R096,Sukkur,09:15,Daily,
+R096,Sukkur,15:15,Daily,
+R096,Sukkur,20:30,Daily,
+R097,Karachi,08:00,Daily,
+R097,Karachi,22:45,Daily,
+R097,Sukkur,09:00,Daily,
+R097,Sukkur,21:45,Daily,
+R098,Karachi,07:45,Daily,
+R098,Karachi,16:00,Daily,
+R098,Karachi,22:00,Daily,
+R098,Quetta,08:30,Daily,
+R098,Quetta,15:45,Daily,
+R098,Quetta,20:45,Daily,
+R099,Karachi,09:15,Daily,
+R099,Karachi,20:30,Daily,
+R099,Quetta,09:30,Daily,
+R099,Quetta,21:45,Daily,
+R100,Karachi,10:00,Daily,
+R100,Karachi,15:00,Daily,
+R100,Karachi,20:30,Daily,
+R100,Rawalpindi,09:30,Daily,
+R100,Rawalpindi,16:45,Daily,
+R100,Rawalpindi,23:00,Daily,
+R101,Karachi,09:15,Daily,
+R101,Karachi,20:15,Daily,
+R101,Rawalpindi,08:30,Daily,
+R101,Rawalpindi,21:45,Daily,
+R102,Lahore,05:15,Daily,
+R102,Lahore,08:45,Daily,
+R102,Lahore,11:00,Daily,
+R102,Lahore,13:45,Daily,
+R102,Lahore,16:00,Daily,
+R102,Lahore,18:30,Daily,
+R102,Lahore,22:15,Daily,
+R102,Rawalpindi,07:00,Daily,
+R102,Rawalpindi,09:00,Daily,
+R102,Rawalpindi,11:45,Daily,
+R102,Rawalpindi,15:30,Daily,
+R102,Rawalpindi,17:15,Daily,
+R102,Rawalpindi,22:15,Daily,
+R103,Lahore,08:30,Daily,
+R103,Lahore,10:45,Daily,
+R103,Lahore,16:45,Daily,
+R103,Lahore,20:45,Daily,
+R103,Rawalpindi,06:45,Daily,
+R103,Rawalpindi,14:00,Daily,
+R103,Rawalpindi,20:45,Daily,
+R104,Lahore,08:15,Daily,
+R104,Lahore,14:30,Daily,
+R104,Lahore,21:00,Daily,
+R104,Peshawar,10:00,Daily,
+R104,Peshawar,15:30,Daily,
+R104,Peshawar,21:15,Daily,
+R105,Lahore,08:30,Daily,
+R105,Lahore,22:15,Daily,
+R105,Peshawar,08:30,Daily,
+R105,Peshawar,20:15,Daily,
+R106,Lahore,06:30,Daily,
+R106,Lahore,09:15,Daily,
+R106,Lahore,12:00,Daily,
+R106,Lahore,15:45,Daily,
+R106,Lahore,17:45,Daily,
+R106,Lahore,20:30,Daily,
+R106,Gujranwala,05:45,Daily,
+R106,Gujranwala,08:30,Daily,
+R106,Gujranwala,11:45,Daily,
+R106,Gujranwala,14:45,Daily,
+R106,Gujranwala,18:15,Daily,
+R106,Gujranwala,20:30,Daily,
+R107,Lahore,07:00,Daily,
+R107,Lahore,12:45,Daily,
+R107,Lahore,15:45,Daily,
+R107,Lahore,19:30,Daily,
+R107,Gujranwala,05:45,Daily,
+R107,Gujranwala,10:15,Daily,
+R107,Gujranwala,17:15,Daily,
+R107,Gujranwala,19:15,Daily,
+R108,Islamabad,06:15,Daily,
+R108,Islamabad,10:15,Daily,
+R108,Islamabad,11:45,Daily,
+R108,Islamabad,15:00,Daily,
+R108,Islamabad,19:00,Daily,
+R108,Islamabad,22:00,Daily,
+R108,Faisalabad,05:30,Daily,
+R108,Faisalabad,07:45,Daily,
+R108,Faisalabad,10:45,Daily,
+R108,Faisalabad,13:00,Daily,
+R108,Faisalabad,14:30,Daily,
+R108,Faisalabad,17:15,Daily,
+R108,Faisalabad,19:30,Daily,
+R108,Faisalabad,22:15,Daily,
+R109,Islamabad,07:45,Daily,
+R109,Islamabad,09:15,Daily,
+R109,Islamabad,14:45,Daily,
+R109,Islamabad,17:00,Daily,
+R109,Islamabad,20:15,Daily,
+R109,Faisalabad,08:00,Daily,
+R109,Faisalabad,12:45,Daily,
+R109,Faisalabad,15:00,Daily,
+R109,Faisalabad,20:30,Daily,
+R110,Islamabad,07:45,Daily,
+R110,Islamabad,15:15,Daily,
+R110,Islamabad,20:45,Daily,
+R110,Multan,07:00,Daily,
+R110,Multan,16:00,Daily,
+R110,Multan,21:15,Daily,
+R111,Islamabad,07:30,Daily,
+R111,Islamabad,23:15,Daily,
+R111,Multan,09:00,Daily,
+R111,Multan,23:15,Daily,
+R112,Islamabad,07:00,Daily,
+R112,Islamabad,08:30,Daily,
+R112,Islamabad,11:30,Daily,
+R112,Islamabad,13:45,Daily,
+R112,Islamabad,15:45,Daily,
+R112,Islamabad,18:45,Daily,
+R112,Islamabad,22:00,Daily,
+R112,Sialkot City,05:15,Daily,
+R112,Sialkot City,09:30,Daily,
+R112,Sialkot City,13:15,Daily,
+R112,Sialkot City,16:00,Daily,
+R112,Sialkot City,17:30,Daily,
+R112,Sialkot City,20:30,Daily,
+R113,Islamabad,07:45,Daily,
+R113,Islamabad,10:15,Daily,
+R113,Islamabad,15:00,Daily,
+R113,Islamabad,21:00,Daily,
+R113,Sialkot City,06:30,Daily,
+R113,Sialkot City,10:30,Daily,
+R113,Sialkot City,13:45,Daily,
+R113,Sialkot City,18:15,Daily,
+R113,Sialkot City,22:00,Daily,
+R114,Multan,06:15,Daily,
+R114,Multan,08:00,Daily,
+R114,Multan,12:15,Daily,
+R114,Multan,14:15,Daily,
+R114,Multan,16:30,Daily,
+R114,Multan,19:45,Daily,
+R114,Multan,21:30,Daily,
+R114,Faisalabad,06:15,Daily,
+R114,Faisalabad,09:30,Daily,
+R114,Faisalabad,12:00,Daily,
+R114,Faisalabad,13:30,Daily,
+R114,Faisalabad,17:00,Daily,
+R114,Faisalabad,19:45,Daily,
+R114,Faisalabad,21:15,Daily,
+R115,Multan,06:30,Daily,
+R115,Multan,13:00,Daily,
+R115,Multan,21:30,Daily,
+R115,Faisalabad,06:45,Daily,
+R115,Faisalabad,11:30,Daily,
+R115,Faisalabad,14:45,Daily,
+R115,Faisalabad,19:30,Daily,
+R116,Multan,09:15,Daily,
+R116,Multan,14:30,Daily,
+R116,Multan,21:15,Daily,
+R116,Quetta,07:30,Daily,
+R116,Quetta,17:00,Daily,
+R116,Quetta,20:30,Daily,
+R117,Multan,09:45,Daily,
+R117,Multan,23:00,Daily,
+R117,Quetta,10:00,Daily,
+R117,Quetta,21:30,Daily,
+R118,Sukkur,07:30,Daily,
+R118,Sukkur,15:15,Daily,
+R118,Sukkur,23:00,Daily,
+R118,Quetta,08:15,Daily,
+R118,Quetta,16:45,Daily,
+R118,Quetta,23:00,Daily,
+R119,Sukkur,07:45,Daily,
+R119,Sukkur,21:30,Daily,
+R119,Quetta,10:00,Daily,
+R119,Quetta,21:30,Daily,
+R120,Hyderabad City,06:45,Daily,
+R120,Hyderabad City,09:45,Daily,
+R120,Hyderabad City,11:45,Daily,
+R120,Hyderabad City,15:15,Daily,
+R120,Hyderabad City,19:15,Daily,
+R120,Hyderabad City,22:00,Daily,
+R120,Sukkur,05:45,Daily,
+R120,Sukkur,08:30,Daily,
+R120,Sukkur,10:00,Daily,
+R120,Sukkur,12:30,Daily,
+R120,Sukkur,15:30,Daily,
+R120,Sukkur,17:00,Daily,
+R120,Sukkur,18:45,Daily,
+R120,Sukkur,21:30,Daily,
+R121,Hyderabad City,08:00,Daily,
+R121,Hyderabad City,21:45,Daily,
+R121,Sukkur,08:45,Daily,
+R121,Sukkur,22:00,Daily,
+R122,Bahawalpur,09:45,Daily,
+R122,Bahawalpur,14:15,Daily,
+R122,Bahawalpur,20:15,Daily,
+R122,Lahore,08:00,Daily,
+R122,Lahore,14:45,Daily,
+R122,Lahore,20:45,Daily,
+R123,Bahawalpur,08:45,Daily,
+R123,Bahawalpur,21:30,Daily,
+R123,Lahore,08:15,Daily,
+R123,Lahore,22:00,Daily,
+R124,Rahim Yar Khan,08:30,Daily,
+R124,Rahim Yar Khan,16:15,Daily,
+R124,Rahim Yar Khan,22:45,Daily,
+R124,Karachi,08:15,Daily,
+R124,Karachi,15:30,Daily,
+R124,Karachi,21:30,Daily,
+R125,Rahim Yar Khan,08:00,Daily,
+R125,Rahim Yar Khan,21:00,Daily,
+R125,Karachi,09:45,Daily,
+R125,Karachi,22:45,Daily,
+R126,Rawalpindi,06:45,Daily,
+R126,Rawalpindi,08:30,Daily,
+R126,Rawalpindi,10:30,Daily,
+R126,Rawalpindi,13:30,Daily,
+R126,Rawalpindi,15:00,Daily,
+R126,Rawalpindi,17:45,Daily,
+R126,Rawalpindi,19:45,Daily,
+R126,Rawalpindi,22:15,Daily,
+R126,Peshawar,06:30,Daily,
+R126,Peshawar,10:00,Daily,
+R126,Peshawar,13:00,Daily,
+R126,Peshawar,16:15,Daily,
+R126,Peshawar,19:00,Daily,
+R126,Peshawar,22:15,Daily,
+R127,Rawalpindi,07:00,Daily,
+R127,Rawalpindi,11:00,Daily,
+R127,Rawalpindi,13:45,Daily,
+R127,Rawalpindi,17:45,Daily,
+R127,Rawalpindi,20:45,Daily,
+R127,Peshawar,08:45,Daily,
+R127,Peshawar,14:15,Daily,
+R127,Peshawar,19:45,Daily,
+R128,Islamabad,09:15,Daily,
+R128,Islamabad,14:30,Daily,
+R128,Islamabad,21:00,Daily,
+R128,Gilgit,07:15,Daily,
+R128,Gilgit,15:45,Daily,
+R128,Gilgit,23:15,Daily,
+R129,Islamabad,08:00,Daily,
+R129,Islamabad,21:45,Daily,
+R129,Gilgit,09:45,Daily,
+R129,Gilgit,20:30,Daily,
+R130,Karachi,08:15,Daily,
+R130,Karachi,16:00,Daily,
+R130,Karachi,22:45,Daily,
+R130,Gwadar,08:15,Daily,
+R130,Gwadar,15:15,Daily,
+R130,Gwadar,22:00,Daily,
+R131,Karachi,09:30,Daily,
+R131,Karachi,22:00,Daily,
+R131,Gwadar,09:30,Daily,
+R131,Gwadar,20:15,Daily,
+R132,Hyderabad City,06:00,Daily,
+R132,Hyderabad City,12:45,Daily,
+R132,Hyderabad City,18:45,Daily,
+R132,Nawabshah,07:45,Daily,
+R132,Nawabshah,12:00,Daily,
+R132,Nawabshah,15:15,Daily,
+R132,Nawabshah,20:00,Daily,
+R133,Nawabshah,06:45,Daily,
+R133,Nawabshah,11:15,Daily,
+R133,Nawabshah,13:45,Daily,
+R133,Nawabshah,17:00,Daily,
+R133,Nawabshah,22:00,Daily,
+R133,Sukkur,08:15,Daily,
+R133,Sukkur,11:45,Daily,
+R133,Sukkur,15:00,Daily,
+R133,Sukkur,19:45,Daily,
+R134,Sukkur,05:30,Daily,
+R134,Sukkur,11:00,Daily,
+R134,Sukkur,13:00,Daily,
+R134,Sukkur,17:15,Daily,
+R134,Sukkur,21:15,Daily,
+R134,Larkana,06:30,Daily,
+R134,Larkana,12:30,Daily,
+R134,Larkana,14:30,Daily,
+R134,Larkana,22:00,Daily,
+R135,Karachi,07:30,Daily,
+R135,Karachi,23:00,Daily,
+R135,Larkana,09:00,Daily,
+R135,Larkana,20:00,Daily,
+R136,Sukkur,06:00,Daily,
+R136,Sukkur,09:00,Daily,
+R136,Sukkur,13:15,Daily,
+R136,Sukkur,17:15,Daily,
+R136,Sukkur,21:00,Daily,
+R136,Rahim Yar Khan,07:30,Daily,
+R136,Rahim Yar Khan,11:45,Daily,
+R136,Rahim Yar Khan,20:30,Daily,
+R137,Rahim Yar Khan,07:30,Daily,
+R137,Rahim Yar Khan,10:00,Daily,
+R137,Rahim Yar Khan,13:00,Daily,
+R137,Rahim Yar Khan,18:15,Daily,
+R137,Rahim Yar Khan,22:15,Daily,
+R137,Bahawalpur,07:45,Daily,
+R137,Bahawalpur,09:30,Daily,
+R137,Bahawalpur,13:00,Daily,
+R137,Bahawalpur,17:30,Daily,
+R137,Bahawalpur,20:30,Daily,
+R138,Bahawalpur,05:45,Daily,
+R138,Bahawalpur,09:45,Daily,
+R138,Bahawalpur,13:00,Daily,
+R138,Bahawalpur,18:00,Daily,
+R138,Bahawalpur,20:15,Daily,
+R138,Multan,06:15,Daily,
+R138,Multan,09:45,Daily,
+R138,Multan,13:00,Daily,
+R138,Multan,17:30,Daily,
+R138,Multan,20:30,Daily,
+R139,Multan,05:45,Daily,
+R139,Multan,09:30,Daily,
+R139,Multan,13:30,Daily,
+R139,Multan,17:15,Daily,
+R139,Multan,21:15,Daily,
+R139,Khanewal,08:15,Daily,
+R139,Khanewal,11:45,Daily,
+R139,Khanewal,17:15,Daily,
+R139,Khanewal,19:15,Daily,
+R140,Khanewal,07:30,Daily,
+R140,Khanewal,10:30,Daily,
+R140,Khanewal,14:00,Daily,
+R140,Khanewal,17:00,Daily,
+R140,Khanewal,20:45,Daily,
+R140,Sahiwal,06:45,Daily,
+R140,Sahiwal,13:45,Daily,
+R140,Sahiwal,18:15,Daily,
+R141,Sahiwal,06:00,Daily,
+R141,Sahiwal,13:00,Daily,
+R141,Sahiwal,19:30,Daily,
+R141,Okara,06:30,Daily,
+R141,Okara,10:45,Daily,
+R141,Okara,14:15,Daily,
+R141,Okara,17:45,Daily,
+R141,Okara,20:00,Daily,
+R142,Okara,07:15,Daily,
+R142,Okara,09:30,Daily,
+R142,Okara,14:15,Daily,
+R142,Okara,16:45,Daily,
+R142,Okara,20:45,Daily,
+R142,Lahore,09:45,Daily,
+R142,Lahore,14:45,Daily,
+R142,Lahore,19:30,Daily,
+R143,Lahore,07:45,Daily,
+R143,Lahore,10:45,Daily,
+R143,Lahore,15:45,Daily,
+R143,Lahore,19:30,Daily,
+R143,Gujrat,07:30,Daily,
+R143,Gujrat,10:30,Daily,
+R143,Gujrat,15:15,Daily,
+R143,Gujrat,21:00,Daily,
+R144,Lahore,07:30,Daily,
+R144,Lahore,12:30,Daily,
+R144,Lahore,15:45,Daily,
+R144,Lahore,20:45,Daily,
+R144,Sargodha,07:00,Daily,
+R144,Sargodha,12:45,Daily,
+R144,Sargodha,15:45,Daily,
+R144,Sargodha,20:45,Daily,
+R145,Faisalabad,07:30,Daily,
+R145,Faisalabad,11:45,Daily,
+R145,Faisalabad,21:00,Daily,
+R145,Sargodha,08:00,Daily,
+R145,Sargodha,11:15,Daily,
+R145,Sargodha,15:00,Daily,
+R145,Sargodha,20:45,Daily,
+R146,Sargodha,07:00,Daily,
+R146,Sargodha,11:30,Daily,
+R146,Sargodha,13:30,Daily,
+R146,Sargodha,16:15,Daily,
+R146,Sargodha,21:15,Daily,
+R146,Islamabad,07:00,Daily,
+R146,Islamabad,12:30,Daily,
+R146,Islamabad,19:45,Daily,
+R147,Sargodha,06:45,Daily,
+R147,Sargodha,12:30,Daily,
+R147,Sargodha,19:00,Daily,
+R147,Jhelum,07:00,Daily,
+R147,Jhelum,12:30,Daily,
+R147,Jhelum,14:45,Daily,
+R147,Jhelum,21:30,Daily,
+R148,Gujranwala,08:15,Daily,
+R148,Gujranwala,11:00,Daily,
+R148,Gujranwala,15:15,Daily,
+R148,Gujranwala,19:00,Daily,
+R148,Sialkot City,09:30,Daily,
+R148,Sialkot City,12:15,Daily,
+R148,Sialkot City,21:30,Daily,
+R149,Gujranwala,07:15,Daily,
+R149,Gujranwala,10:15,Daily,
+R149,Gujranwala,14:30,Daily,
+R149,Gujranwala,17:30,Daily,
+R149,Gujranwala,21:45,Daily,
+R149,Wazirabad,07:30,Daily,
+R149,Wazirabad,13:15,Daily,
+R149,Wazirabad,18:00,Daily,
+R150,Wazirabad,07:15,Daily,
+R150,Wazirabad,10:30,Daily,
+R150,Wazirabad,16:30,Daily,
+R150,Wazirabad,22:00,Daily,
+R150,Gujrat,05:45,Daily,
+R150,Gujrat,14:00,Daily,
+R150,Gujrat,18:00,Daily,
+R151,Wazirabad,06:00,Daily,
+R151,Wazirabad,14:30,Daily,
+R151,Wazirabad,21:30,Daily,
+R151,Sialkot City,08:30,Daily,
+R151,Sialkot City,12:30,Daily,
+R151,Sialkot City,14:45,Daily,
+R151,Sialkot City,20:45,Daily,
+R152,Gujrat,05:45,Daily,
+R152,Gujrat,13:15,Daily,
+R152,Gujrat,20:45,Daily,
+R152,Jhelum,06:45,Daily,
+R152,Jhelum,15:15,Daily,
+R152,Jhelum,18:30,Daily,
+R153,Jhelum,07:45,Daily,
+R153,Jhelum,11:45,Daily,
+R153,Jhelum,17:00,Daily,
+R153,Jhelum,19:30,Daily,
+R153,Rawalpindi,06:30,Daily,
+R153,Rawalpindi,09:30,Daily,
+R153,Rawalpindi,14:15,Daily,
+R153,Rawalpindi,16:30,Daily,
+R153,Rawalpindi,22:00,Daily,
+R154,Islamabad,07:30,Daily,
+R154,Islamabad,11:30,Daily,
+R154,Islamabad,14:45,Daily,
+R154,Islamabad,16:30,Daily,
+R154,Islamabad,22:15,Daily,
+R154,Jhelum,05:45,Daily,
+R154,Jhelum,10:15,Daily,
+R154,Jhelum,14:00,Daily,
+R154,Jhelum,17:15,Daily,
+R154,Jhelum,21:00,Daily,
+R155,Islamabad,06:45,Daily,
+R155,Islamabad,09:15,Daily,
+R155,Islamabad,14:00,Daily,
+R155,Islamabad,16:15,Daily,
+R155,Islamabad,21:15,Daily,
+R155,Gujrat,06:45,Daily,
+R155,Gujrat,13:00,Daily,
+R155,Gujrat,20:00,Daily,
+R156,Faisalabad,06:15,Daily,
+R156,Faisalabad,10:30,Daily,
+R156,Faisalabad,14:30,Daily,
+R156,Faisalabad,18:30,Daily,
+R156,Faisalabad,21:30,Daily,
+R156,Sahiwal,08:15,Daily,
+R156,Sahiwal,10:15,Daily,
+R156,Sahiwal,16:00,Daily,
+R156,Sahiwal,20:15,Daily,
+R157,Multan,05:45,Daily,
+R157,Multan,11:45,Daily,
+R157,Multan,16:45,Daily,
+R157,Multan,19:15,Daily,
+R157,Rahim Yar Khan,07:00,Daily,
+R157,Rahim Yar Khan,10:00,Daily,
+R157,Rahim Yar Khan,13:45,Daily,
+R157,Rahim Yar Khan,18:15,Daily,
+R157,Rahim Yar Khan,21:30,Daily,
+R158,Multan,06:30,Daily,
+R158,Multan,12:00,Daily,
+R158,Multan,21:15,Daily,
+R158,Sahiwal,08:45,Daily,
+R158,Sahiwal,11:45,Daily,
+R158,Sahiwal,21:00,Daily,
+R159,Peshawar,09:45,Daily,
+R159,Peshawar,21:00,Daily,
+R159,Chitral,09:30,Daily,
+R159,Chitral,22:45,Daily,
+R160,Islamabad,07:15,Daily,
+R160,Islamabad,21:15,Daily,
+R160,Skardu,08:30,Daily,
+R160,Skardu,20:00,Daily,
+R161,Gilgit,05:45,Daily,
+R161,Gilgit,10:45,Daily,
+R161,Gilgit,14:00,Daily,
+R161,Gilgit,18:30,Daily,
+R161,Gilgit,21:45,Daily,
+R161,Skardu,08:00,Daily,
+R161,Skardu,13:00,Daily,
+R161,Skardu,20:45,Daily,
+R162,Karachi,08:15,Daily,
+R162,Karachi,23:00,Daily,
+R162,Turbat,09:15,Daily,
+R162,Turbat,21:00,Daily,
+R163,Gwadar,07:45,Daily,
+R163,Gwadar,11:30,Daily,
+R163,Gwadar,14:30,Daily,
+R163,Gwadar,17:45,Daily,
+R163,Gwadar,21:45,Daily,
+R163,Turbat,08:30,Daily,
+R163,Turbat,10:30,Daily,
+R163,Turbat,16:00,Daily,
+R163,Turbat,20:30,Daily,
