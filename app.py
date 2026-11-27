@@ -23,6 +23,7 @@ Query parameters (/search and /api/route)
   alpha, beta, gamma    weights for criterion=balanced
 
 Run:  python app.py      then open http://127.0.0.1:5000
+Deploy on Vercel: see the README (app.py exposes `app`; static files are in public/static).
 """
 
 from datetime import date, datetime, timedelta, timezone
@@ -83,7 +84,9 @@ def now_pkt() -> datetime:
 
 def create_app(data_dir: Path = BASE_DIR / "data", clock=now_pkt) -> Flask:
     """`clock` returns the current time in Pakistan; tests pass a fixed one."""
-    app = Flask(__name__)
+    # Static files live in public/static: Vercel serves public/** from its CDN at the same
+    # /static/... URLs, and Flask serves the same folder when you run the app locally.
+    app = Flask(__name__, static_folder=str(BASE_DIR / "public" / "static"), static_url_path="/static")
     data_dir = Path(data_dir)
     graph: Graph = load_graph(data_dir / "cities.csv", data_dir / "routes.csv")
     fares = load_fares(data_dir / "fare_classes.csv")
@@ -374,5 +377,8 @@ def create_app(data_dir: Path = BASE_DIR / "data", clock=now_pkt) -> Flask:
     return app
 
 
+# Module-level app: Vercel (and gunicorn, e.g. `gunicorn app:app`) look for a Flask instance named `app`.
+app = create_app()
+
 if __name__ == "__main__":
-    create_app().run(debug=True)
+    app.run(debug=True)

@@ -199,9 +199,6 @@ All images live in the `images/` folder next to this file.
 
 ![Karachi to Lahore, Balanced with weights](images/karachi_to_lahore_with_weights.png)
 
----
-
-
 ## How the tests give confidence
 
 `tests/test_algorithms.py` checks Dijkstra against an **independent Bellman-Ford** implementation for
@@ -214,3 +211,7 @@ every page and API endpoint with a fixed clock.
 
 Routes, timetables, flight and train numbers, prices, durations and carriers are **illustrative sample data** generated from real city
 coordinates with simple distance formulas. They are not real timetables or fares.
+
+---
+
+Viva preparation (data structure choices, complexity, likely examiner questions) is in [VIVA_NOTES.md](VIVA_NOTES.md).
